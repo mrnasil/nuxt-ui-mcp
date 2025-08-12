@@ -1,0 +1,39 @@
+{
+  "name": "nuxt-ui-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Nuxt UI components and configuration",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "lint": "eslint src --ext .ts",
+    "type-check": "tsc --noEmit",
+    "preview": "nitro preview",
+    "nitro:dev": "nitro dev",
+        "nitro:build": "nitro build"
+  },
+  "keywords": ["mcp", "nuxt-ui", "nitro", "server","nuxt"],
+  "publisher": "mrnasil",
+  "author": {
+    "name": "Faruk ARIGUN",
+    "email": "mail@farukarigun.com"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.2",
+    "nitropack": "^2.12.4",
+    "zod": "^4.0.17",
+    "defu": "^6.1.4",
+    "h3": "^1.15.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "typescript": "^5.9.2",
+    "tsx": "^4.20.4",
+    "eslint": "^9.33.0",
+    "@typescript-eslint/eslint-plugin": "^8.39.1",
+    "@typescript-eslint/parser": "^8.39.1"
+  }
+}
